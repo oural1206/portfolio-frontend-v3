@@ -61,7 +61,7 @@ useSeoMeta({
         </div>
         <div>
           <dt>Remerciements pour la prise de vue et la figuration</dt>
-          <dd>Claire, Adam, Darren et Gwendolyn</dd>
+          <dd>Claire, Adam, Darren et Gwendon</dd>
         </div>
       </dl>
     </section>
