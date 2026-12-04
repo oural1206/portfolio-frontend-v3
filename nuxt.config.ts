@@ -12,6 +12,13 @@ export default defineNuxtConfig({
   runtimeConfig: {
     public: {
       lastUpdatedAt,
+      cyberCvSource: '', // Surcharge facultative via NUXT_PUBLIC_CYBER_CV_SOURCE.
+    },
+  },
+  // Le lecteur utilise les composants web natifs de Video.js.
+  vue: {
+    compilerOptions: {
+      isCustomElement: tag => ['media-i18n', 'video-player', 'video-skin', 'hlsjs-video'].includes(tag),
     },
   },
   modules: ['@nuxt/eslint', '@nuxt/fonts', '@nuxt/content', '@nuxt/image'],
