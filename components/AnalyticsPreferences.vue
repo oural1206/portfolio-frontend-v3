@@ -110,17 +110,20 @@ onBeforeUnmount(() => {
     <h2 id="analytics-preferences-heading">
       Statistiques de visite
     </h2>
-    <p>
-      Avec ton accord, ce site utilise Umami Cloud pour mesurer les visites. Umami reçoit les pages consultées,
-      leur heure de consultation et des informations sur ton appareil et ton navigateur. Tu peux modifier ton choix
-      à tout moment via « Préférences de confidentialité » en bas de page.
-    </p>
+    <p>On mesure la fréquentation du site avec ton accord.</p>
+    <details class="preferences-details">
+      <summary>En savoir plus</summary>
+      <p>
+        Umami Cloud reçoit les pages consultées, l’heure des visites et des informations sur ton appareil
+        et ton navigateur. Tu peux changer ton choix via « Préférences de confidentialité » en bas de page.
+      </p>
+    </details>
     <div class="preferences-actions">
       <button type="button" @click="choose('refused')">
         Refuser
       </button>
-      <button type="button" @click="choose('accepted')">
-        Accepter
+      <button type="button" class="preferences-allow" @click="choose('accepted')">
+        Autoriser
       </button>
     </div>
   </section>
@@ -141,7 +144,9 @@ onBeforeUnmount(() => {
   position: fixed
   z-index: 1000
   inset: auto 1rem 1rem
-  width: min(33rem, calc(100% - 2rem))
+  width: min(26rem, calc(100% - 2rem))
+  max-height: calc(100dvh - 2rem)
+  overflow: auto
   margin-inline: auto
   padding: 1.25rem
   border: 1px solid $color-secondary
@@ -157,8 +162,19 @@ onBeforeUnmount(() => {
     margin: 0
     font-size: 0.95rem
 
+.preferences-details
+  margin-top: 0.4rem
+  font-size: 0.875rem
+  summary
+    width: fit-content
+    text-decoration: underline
+    cursor: pointer
+  p
+    margin-top: 0.4rem
+
 .preferences-actions
-  display: flex
+  display: grid
+  grid-template-columns: repeat(2, minmax(0, 1fr))
   gap: 0.75rem
   margin-top: 1rem
   button
@@ -169,4 +185,6 @@ onBeforeUnmount(() => {
     color: inherit
     font: inherit
     cursor: pointer
+  .preferences-allow
+    color: $color-highlight
 </style>
