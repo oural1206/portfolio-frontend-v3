@@ -23,7 +23,7 @@ const formattedLastUpdatedAt = computed(() => {
   <footer>
     <div class="container">
       <p>© 2026 Jules JARDRI. Tous droits réservés.</p>
-      <!-- <AnalyticsPreferences /> -->
+      <AnalyticsPreferences />
       <p class="footer-updated-at">
         Derniere modification : {{ formattedLastUpdatedAt }}
       </p>

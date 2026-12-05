@@ -98,7 +98,7 @@ onBeforeUnmount(() => {
 </script>
 
 <template>
-  <button
+  <!--  <button
     v-if="available"
     type="button"
     class="preferences-link"
@@ -107,6 +107,7 @@ onBeforeUnmount(() => {
   >
     Préférences de confidentialité
   </button>
+  -->
 
   <section v-if="showPanel" class="preferences-panel" aria-labelledby="analytics-preferences-heading">
     <h2 id="analytics-preferences-heading">
