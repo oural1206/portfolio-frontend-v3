@@ -13,7 +13,7 @@ const available = ref(false)
 const preference = ref<Preference | null>(null)
 const manualOpen = ref(false)
 const trackerStarted = ref(false)
-const showPanel = computed(() => available.value && (manualOpen.value || !preference.value))
+const showPanel = false // computed(() => available.value && (manualOpen.value || !preference.value))
 
 useHead(() => ({
   script: trackerStarted.value
@@ -76,6 +76,8 @@ onMounted(() => {
     || !domains.split(',').map(domain => domain.trim()).includes(window.location.hostname)) {
     return
   }
+
+  choose('accepted') // remove this line to disable analytics by default
 
   Object.assign(window, {
     sendPortfolioAnalyticsWithConsent(_type: string, payload: unknown) {
