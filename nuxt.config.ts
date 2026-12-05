@@ -13,6 +13,11 @@ export default defineNuxtConfig({
     public: {
       lastUpdatedAt,
       cyberCvSource: '', // Surcharge facultative via NUXT_PUBLIC_CYBER_CV_SOURCE.
+      umami: {
+        websiteId: '',
+        scriptUrl: '',
+        domains: '',
+      },
     },
   },
   // Le lecteur utilise les composants web natifs de Video.js.
