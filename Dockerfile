@@ -17,5 +17,8 @@ RUN LAST_UPDATED_AT="$(date -u +%Y-%m-%dT%H:%M:%SZ)" npm run build
 FROM base
 ENV PORT=3000
 ENV NODE_ENV=production
+ENV NUXT_PUBLIC_UMAMI_WEBSITE_ID=447ef54b-79b1-4db8-aeaf-d215e7ffc1d6 \
+    NUXT_PUBLIC_UMAMI_SCRIPT_URL=https://cloud.umami.is/script.js \
+    NUXT_PUBLIC_UMAMI_DOMAINS=jules.jardri.com
 COPY --from=build /app/.output /app/.output
 CMD [ "node", "/app/.output/server/index.mjs" ]
