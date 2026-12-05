@@ -76,7 +76,11 @@ Check out the [deployment documentation](https://nuxt.com/docs/getting-started/d
 
 ## Statistiques Umami
 
-L’image Docker est configurée pour envoyer les statistiques de `jules.jardri.com` à Umami Cloud avec un identifiant de site public. Umami suit les chargements de page et la navigation interne de Nuxt. Il exclut les paramètres et fragments des URL visitées. Pour vérifier l’installation, ouvre le portfolio, navigue vers une autre page et regarde les deux vues dans **Realtime** dans Umami.
+L’image Docker est configurée pour envoyer les statistiques de `jules.jardri.com` à Umami Cloud avec un identifiant de site public. Le navigateur charge Umami uniquement après acceptation. Umami suit alors les chargements de page et la navigation interne de Nuxt, en excluant les paramètres et fragments des URL visitées.
+
+Les choix d’accepter ou de refuser sont mémorisés pendant 180 jours dans le navigateur. Le lien **Préférences de confidentialité** en pied de page permet de changer de choix à tout moment. Un retrait bloque les nouveaux envois, y compris si le script est déjà chargé.
+
+Pour vérifier l’installation, ouvre le portfolio dans une fenêtre privée, accepte les statistiques, navigue vers une autre page et regarde les deux vues dans **Realtime** dans Umami.
 
 Ces variables peuvent être remplacées dans l’environnement du conteneur si le site change de domaine ou d’instance Umami. Les valeurs de `data-website-id` et `src` sont disponibles dans le code de suivi affiché dans Umami.
 
