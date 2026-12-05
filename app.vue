@@ -1,7 +1,7 @@
 <script setup lang="ts">
 const { websiteId, scriptUrl, domains } = useRuntimeConfig().public.umami
 
-if (import.meta.prod && websiteId && scriptUrl.startsWith('https://') && domains) {
+if (!import.meta.dev && websiteId && scriptUrl.startsWith('https://') && domains) {
   useHead({
     script: [{
       'key': 'umami',
