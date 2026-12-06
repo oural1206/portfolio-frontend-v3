@@ -1,6 +1,9 @@
-import process from 'node:process'
+/* ============================================================================
+   CONFIGURATION NUXT
+   Configure le portfolio et les fichiers générés par Nuxt.
+   ========================================================================== */
 
-// https://nuxt.com/docs/api/configuration/nuxt-config
+import process from 'node:process'
 
 // Expose la date de mise a jour pour l'affichage global du site. (pour le footer)
 const lastUpdatedAt = process.env.LAST_UPDATED_AT
@@ -9,6 +12,14 @@ export default defineNuxtConfig({
   compatibilityDate: '2024-04-03',
   pages: true,
   devtools: { enabled: true },
+
+  // ===================== FICHIERS GÉNÉRÉS ===================== //
+
+  // Le build peut nettoyer son dossier pendant que le serveur de dev utilise .nuxt.
+  $production: {
+    buildDir: '.nuxt-build',
+  },
+  ignore: ['.nuxt-build'],
   runtimeConfig: {
     public: {
       lastUpdatedAt,
