@@ -8,6 +8,7 @@ import AboutMe from '~/components/HomeView/About-me.vue'
 import Advices from '~/components/HomeView/Advices.vue'
 import Competences from '~/components/HomeView/Competences.vue'
 import Contacts from '~/components/HomeView/Contacts.vue'
+import CyberCvCard from '~/components/HomeView/CyberCvCard.vue'
 import Experiences from '~/components/HomeView/Experiences.vue'
 import HeroBanner from '~/components/HomeView/HeroBanner.vue'
 import Productions from '~/components/HomeView/Productions.vue'
@@ -39,6 +40,7 @@ useSeoMeta({
 <template>
   <div>
     <HeroBanner />
+    <CyberCvCard />
     <AboutMe />
     <Productions />
     <Competences />

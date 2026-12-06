@@ -1,3 +1,8 @@
+/* ============================================================================
+   STYLES GLOBAUX
+   Définit la typographie et les états communs aux pages du portfolio.
+   ========================================================================== */
+
 @use "variables" as *
 
 ::-webkit-scrollbar
@@ -17,21 +22,17 @@ p, ul
   font-size: 1.05rem
   font-weight: 500
 
+// ===================== SURLIGNAGE DU TEXTE ===================== //
+
 strong
   color: $color-primary
   font-weight: 700
-  &.dark-bg
-    color: $color-text-on-highlight
 
 strong, .highlight
-  background: linear-gradient(180deg, transparent 52%, $highlight-mark 52%)
+  @include text-marker
 
-strong.dark-bg, .highlight.dark-bg
-  background: linear-gradient(180deg, transparent 8%, $color-highlight 8%)
-  border-radius: 0.16em
-  box-decoration-break: clone
-  padding: 0 0.12em
-  -webkit-box-decoration-break: clone
+strong.dark-bg, .highlight.dark-bg, .image-text-link.dark-bg
+  @include text-marker-on-dark
 
 a:not(.unstyled), .image-text-link
   font-weight: 600

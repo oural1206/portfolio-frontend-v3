@@ -765,7 +765,7 @@ onBeforeUnmount(() => {
       color: $color-text-on-dark
       line-height: 1.75
     :deep(strong)
-      color: $color-highlight
+      @include text-marker-on-dark
       font-weight: 900
     :deep(ul), :deep(ol)
       border-left: 0.25rem solid $color-highlight

@@ -1,3 +1,8 @@
+/* ============================================================================
+   LECTEUR DE PROJETS
+   Met en forme les fiches et leurs médias sur fond sombre.
+   ========================================================================== */
+
 @use "variables" as *
 
 @mixin content-style
@@ -14,6 +19,8 @@
   p
     color: $color-text-on-dark
     line-height: 1.75
+  strong
+    @include text-marker-on-dark
   ul, ol
     border-left: 0.25rem solid $color-highlight
     display: grid

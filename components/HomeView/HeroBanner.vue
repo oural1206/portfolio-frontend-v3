@@ -32,7 +32,10 @@ onMounted(() => {
         <span class="intro">Hey, moi c'est<br></span>
         <span class="first-name">Jules</span> Jardri
       </h1>
-      <h2>Etudiant en 2ème année de BUT GEII</h2>
+      <h2>
+        Étudiant en 2e année de BUT GEII
+        <span class="study-track">Parcours Automatisme et Informatique Industrielle (AII)</span>
+      </h2>
       <p class="school">
         <a href="https://www.iut.u-bordeaux.fr/geii/" target="_blank" class="unstyled">
           IUT de Bordeaux — site de Gradignan
@@ -126,6 +129,11 @@ onMounted(() => {
       font-size: 1.45rem
       font-weight: 800
       margin-top: 1.5rem
+      .study-track
+        display: block
+        margin-top: 0.35rem
+        font-size: 0.95em
+        font-weight: 600
     .school
       color: $color-highlight
       margin-top: 0.35rem

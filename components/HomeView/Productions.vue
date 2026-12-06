@@ -264,18 +264,6 @@ body.no-scroll
     display: flex
     flex-direction: column
     gap: 2rem
-    strong.dark-bg, .highlight.dark-bg, .image-text-link.dark-bg
-      background: $color-highlight
-      border-radius: 0.18rem
-      box-decoration-break: clone
-      color: $color-text-on-highlight
-      font-weight: 900
-      padding: 0.02em 0.18em
-      -webkit-box-decoration-break: clone
-    .image-text-link.dark-bg
-      text-decoration-color: $color-text-on-highlight
-      &:hover
-        text-decoration-color: $color-primary
     .block-heading
       max-width: 56rem
       width: 100%
